@@ -12,7 +12,7 @@ import java.util.Scanner;
 public class Mavenproject2 {
 
     public static void main(String[] args) {
-
+//HOLA MUNDO
         Scanner entrada = new Scanner(System.in);
         //solicitar al usuario
         double promedio= 0.0;
